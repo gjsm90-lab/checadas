@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solicita tu cotización de Tempo Control | TFGRUPO y NUBYTEC</title>
+<meta name="description" content="Cuéntanos cuántos empleados y centros de trabajo tienes y te contactamos con una cotización de Tempo Control a tu medida. Sin costo ni compromiso.">
+<meta name="theme-color" content="#061433">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<!-- Vista previa al compartir (WhatsApp, Facebook, LinkedIn): las URL deben ser absolutas -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Solicita tu cotización de Tempo Control">
+<meta property="og:description" content="Registro electrónico de asistencias con Tempo Control. Cuéntanos lo básico y te contactamos con una propuesta a tu medida.">
+<meta property="og:url" content="https://gjsm90-lab.github.io/checadas/tempo/cotizacion.html">
+<meta property="og:image" content="https://gjsm90-lab.github.io/checadas/tempo/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --n950:#061433; --n900:#0A1F4D; --navy:#0A3071; --blue:#005EB8; --blue-l:#2F86E0;
+  --gold:#F2B101; --gold-d:#D69C00; --maroon:#690136; --pa:#BE1EE3; --pb:#6E00FB;
+  --ink:#0F172A; --slate:#475569; --mute:#64748B; --line:#E2E8F0; --bg:#F5F7FB; --ok:#12B76A; --bad:#E5484D;
+  --r:18px; --sh:0 24px 60px -20px rgba(6,20,51,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- HÉROE ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 8% -10%,rgba(0,94,184,.55),transparent 60%),
+    radial-gradient(700px 520px at 105% 85%,rgba(110,0,251,.45),transparent 60%),
+    linear-gradient(180deg,var(--n950),var(--n900));}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;
+  background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:radial-gradient(ellipse at 30% 30%,#000 30%,transparent 75%)}
+.hero::after{content:"2027";position:absolute;right:-2vw;bottom:-6vw;font-weight:800;font-size:clamp(160px,26vw,380px);line-height:1;
+  color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.06);pointer-events:none;letter-spacing:-.04em}
+.top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.logos{display:flex;align-items:center;gap:18px}
+.logos img.tfg{height:54px;width:auto}
+.logos .x{opacity:.5;font-weight:300;font-size:22px}
+.logos img.cpq{height:26px;width:auto}
+.top .dist{font-size:12.5px;letter-spacing:.04em;opacity:.8;text-align:right}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;grid-template-areas:"txt card" "extra card";column-gap:48px;align-items:start;padding:28px 0 72px}
+.hero-txt{grid-area:txt}.hero-extra{grid-area:extra}.hero-grid .card{grid-area:card}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.dot{width:9px;height:9px;border-radius:50%;background:#FF4D4F;box-shadow:0 0 0 0 rgba(255,77,79,.7);animation:pulso 1.8s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 10px rgba(255,77,79,0)}100%{box-shadow:0 0 0 0 rgba(255,77,79,0)}}
+h1{font-size:clamp(38px,5.6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:20px 0 18px;font-weight:800}
+h1 .hl{background:linear-gradient(90deg,var(--gold),#FFD666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(16px,1.6vw,19px);color:#D7E0F2;max-width:620px;margin:0 0 26px}
+.lead b{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;padding:0;list-style:none}
+.chips li{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);font-weight:600;font-size:15px}
+.chips small{display:block;font-weight:500;color:#AFC0E0;font-size:12px;margin-top:-2px}
+.cuenta{display:flex;gap:10px;align-items:stretch}
+.cuenta .lbl{align-self:center;font-size:13px;color:#AFC0E0;max-width:120px;line-height:1.3}
+.cuenta .u{min-width:72px;text-align:center;padding:10px 8px;border-radius:12px;background:rgba(6,20,51,.55);border:1px solid rgba(255,255,255,.14)}
+.cuenta .u b{display:block;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.cuenta .u span{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#AFC0E0}
+.tz{font-size:12.5px;color:#AFC0E0;margin-top:10px}
+
+/* ---------- TARJETA DE REGISTRO ---------- */
+.card{position:relative;background:#fff;color:var(--ink);border-radius:22px;box-shadow:var(--sh);padding:30px 28px 24px;scroll-margin-top:16px}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:22px 22px 0 0;background:linear-gradient(90deg,var(--gold),var(--pa),var(--pb))}
+.card h2{margin:4px 0 4px;font-size:28px;letter-spacing:-.02em}
+.card .sub{margin:0 0 18px;color:var(--slate);font-size:15px}
+.campo{margin-bottom:14px}
+.campo label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.campo input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:#FAFBFE;transition:border-color .15s,box-shadow .15s}
+.campo input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(0,94,184,.14);background:#fff}
+.campo.err input{border-color:var(--bad);background:#FFF7F7}
+.campo .msg{display:none;color:var(--bad);font-size:12.5px;margin-top:5px;font-weight:600}
+.campo.err .msg{display:block}
+.trampa{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:18px;
+  padding:16px 22px;border-radius:14px;background:var(--gold);color:var(--n950);box-shadow:0 10px 24px -8px rgba(242,177,1,.7);transition:transform .12s,box-shadow .12s,background .12s;text-decoration:none}
+.btn:hover{transform:translateY(-1px);background:#FFC21A}
+.btn:active{transform:translateY(0)}
+.btn[disabled]{opacity:.7;cursor:wait}
+.btn .spin{width:18px;height:18px;border:3px solid rgba(6,20,51,.25);border-top-color:var(--n950);border-radius:50%;animation:gira .8s linear infinite;display:none}
+.btn.cargando .spin{display:block}
+@keyframes gira{to{transform:rotate(360deg)}}
+.privado{margin:12px 0 0;font-size:12px;color:var(--mute);text-align:center}
+.aviso-otro{display:none;margin:0 0 14px;padding:10px 12px;border-radius:10px;background:#EEF5FF;color:var(--navy);font-size:13.5px;font-weight:600}
+.aviso-otro.on{display:block}
+.alerta{display:none;margin:12px 0 0;padding:12px 14px;border-radius:12px;font-size:14px;background:#FFF1F1;color:#8A1C1C}
+.alerta.on{display:block}
+.alerta a{color:#8A1C1C;font-weight:700}
+.exito{display:none;text-align:center;animation:entra .35s ease}
+.exito.on{display:block}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.palomita{width:64px;height:64px;margin:6px auto 12px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#12B76A,#0E9F5D);color:#fff;font-size:34px;box-shadow:0 12px 26px -10px rgba(18,183,106,.8)}
+.exito h3{margin:0 0 8px;font-size:23px;letter-spacing:-.01em}
+.exito p{margin:0 0 12px;color:var(--slate);font-size:15px}
+.agenda-cal{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 18px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:13.5px;color:var(--navy);text-decoration:none;background:#fff;cursor:pointer}
+.pill:hover{border-color:var(--blue)}
+.otro{border-top:1px dashed var(--line);padding-top:16px;margin-top:6px}
+.otro p{color:var(--ink);font-weight:700}
+.btn.sec{background:var(--navy);color:#fff;box-shadow:none;font-size:16px;padding:14px 18px}
+.btn.sec:hover{background:var(--blue)}
+.btn.wa{background:#fff;color:#128C4B;border:1.5px solid #BFE8D2;box-shadow:none;font-size:15px;padding:12px 16px;margin-top:10px}
+.contador{font-size:12.5px;color:var(--mute);margin-top:12px!important}
+
+/* ---------- FRANJA DE DATOS ---------- */
+.datos{background:#fff;border-bottom:1px solid var(--line)}
+.datos .g{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.dato{padding:30px 26px;border-right:1px solid var(--line)}
+.dato:last-child{border-right:0}
+.dato b{display:block;font-size:clamp(26px,3vw,36px);letter-spacing:-.03em;color:var(--navy);line-height:1.1}
+.dato span{display:block;color:var(--slate);font-size:15px;margin-top:6px}
+.fuente{font-size:12px;color:var(--mute);padding:12px 0 18px}
+
+/* ---------- SECCIONES ---------- */
+section{padding:84px 0}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);margin:0 0 10px}
+h2.t{font-size:clamp(30px,3.8vw,46px);line-height:1.08;letter-spacing:-.03em;margin:0 0 14px}
+.intro{font-size:18px;color:var(--slate);max-width:760px;margin:0 0 34px}
+
+/* Autodiagnóstico */
+.diag{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+.preg{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;border-radius:14px;background:#fff;border:1.5px solid var(--line);margin-bottom:10px;transition:border-color .15s}
+.preg p{margin:0;font-weight:600;font-size:15.5px}
+.preg .sn{display:flex;gap:6px;flex-shrink:0}
+.preg button{font:inherit;font-weight:800;font-size:14px;padding:9px 16px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--slate)}
+.preg button[aria-pressed="true"].si{background:#E8F8F0;border-color:var(--ok);color:#0B7A47}
+.preg button[aria-pressed="true"].no{background:#FFF1F1;border-color:var(--bad);color:#B42318}
+.resultado{position:sticky;top:20px;border-radius:20px;padding:26px;background:var(--n950);color:#fff;box-shadow:var(--sh)}
+.resultado .score{font-size:56px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.resultado .score small{font-size:22px;opacity:.6}
+.barra{height:10px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;margin:14px 0 16px}
+.barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--bad),var(--gold),var(--ok));transition:width .4s}
+.resultado h3{margin:0 0 8px;font-size:21px}
+.resultado p{margin:0 0 18px;color:#C9D5EE;font-size:15px}
+.nota-legal{font-size:12.5px;color:var(--mute);margin-top:14px}
+[hidden]{display:none!important}
+.btn.wa-res{background:#25D366;color:#fff;margin-top:10px;box-shadow:none;font-size:16px}
+.btn.wa-res:hover{background:#1EBE5A}
+.lnk-check{display:block;margin-top:14px;color:#FFE7A3;font-weight:700;font-size:14.5px;text-decoration:none}
+.lnk-check:hover{text-decoration:underline}
+.check-exito{margin-top:4px!important;font-size:14px!important}
+.check-exito a{font-weight:700}
+
+/* Agenda */
+.agenda{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:a}
+.paso{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:22px}
+.paso .h{display:inline-block;font-weight:800;font-size:13px;color:var(--blue);background:#EEF5FF;padding:5px 10px;border-radius:8px;margin-bottom:12px}
+.paso h3{margin:0 0 8px;font-size:18px;letter-spacing:-.01em}
+.paso p{margin:0;color:var(--slate);font-size:14.5px}
+
+/* Solución */
+.sol{background:linear-gradient(180deg,#0B0A2E,#14093F 60%,#0B0A2E);color:#fff;position:relative;overflow:hidden}
+.sol::before{content:"";position:absolute;width:720px;height:720px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(190,30,227,.45),transparent 65%)}
+.sol .eyebrow{color:#E192FD}
+.sol .intro{color:#CFC6F2}
+.sol-g{position:relative;display:grid;grid-template-columns:1fr 330px;gap:48px;align-items:center}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.feat{padding:20px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.feat .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:linear-gradient(135deg,var(--pa),var(--pb));margin-bottom:12px}
+.feat h3{margin:0 0 6px;font-size:17px}
+.feat p{margin:0;color:#CFC6F2;font-size:14.5px}
+.incluido{margin-top:22px;padding:20px 22px;border-radius:16px;background:linear-gradient(90deg,rgba(242,177,1,.16),rgba(242,177,1,.04));border:1px solid rgba(242,177,1,.45)}
+.incluido b{color:var(--gold)}
+.incluido p{margin:0}
+.incluido small{display:block;color:#B9B0DE;margin-top:6px;font-size:12px}
+.colabora-nombre{font-weight:800;background:linear-gradient(90deg,#E192FD,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Teléfono ilustrativo */
+.tel{width:300px;margin-inline:auto;border-radius:44px;padding:12px;background:#0C0C12;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 0 0 2px #2A2A35}
+.pantalla{border-radius:34px;overflow:hidden;background:#F6F4FF;color:var(--ink);height:640px;position:relative}
+.isla{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#0C0C12;z-index:3}
+.p-top{padding:46px 18px 14px;background:linear-gradient(135deg,var(--pa),var(--pb));color:#fff}
+.p-top small{opacity:.85;font-size:12px}
+.p-top b{display:block;font-size:19px;margin-top:2px}
+.mapa{height:150px;margin:14px;border-radius:18px;position:relative;overflow:hidden;
+  background:
+   linear-gradient(115deg,transparent 46%,#fff 46%,#fff 50%,transparent 50%),
+   linear-gradient(25deg,transparent 60%,#fff 60%,#fff 63%,transparent 63%),
+   linear-gradient(160deg,#DDEBDD,#CFE3F5)}
+.geo{position:absolute;left:50%;top:52%;width:130px;height:130px;transform:translate(-50%,-50%);border-radius:50%;background:rgba(110,0,251,.14);border:2px dashed rgba(110,0,251,.55)}
+.pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50% 50% 50% 0;rotate:-45deg;background:var(--pb);box-shadow:0 0 0 5px rgba(110,0,251,.2)}
+.ok-geo{margin:0 14px;padding:10px 12px;border-radius:12px;background:#E8F8F0;color:#0B7A47;font-weight:700;font-size:13px}
+.checar{margin:14px;padding:16px;border-radius:16px;text-align:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--pa),var(--pb));box-shadow:0 14px 26px -12px rgba(110,0,251,.7)}
+.ultima{margin:0 14px;font-size:12.5px;color:var(--mute);display:flex;justify-content:space-between}
+.ilus{text-align:center;font-size:11px;color:#9C94C9;margin-top:10px}
+.semana{margin:14px;padding:10px 12px;border-radius:14px;background:#fff;box-shadow:0 4px 14px -8px rgba(30,0,80,.25);font-size:12.5px}
+.semana p{margin:0 0 6px;font-weight:800;font-size:12px;color:#6E00FB;text-transform:uppercase;letter-spacing:.08em}
+.semana div{display:grid;grid-template-columns:1fr auto 18px;gap:8px;padding:5px 0;border-top:1px solid #F0ECFB}
+.semana div span:first-child{font-weight:700}
+.semana .v{color:var(--ok)} .semana .a{color:var(--gold-d)}
+.nav{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:8px 6px 14px;background:#fff;border-top:1px solid #ECE8F8;font-size:17px}
+.nav span{display:flex;flex-direction:column;align-items:center;gap:2px;opacity:.55}
+.nav span.on{opacity:1}
+.nav i{font-style:normal;font-size:10px;font-weight:700;color:#4B4470}
+
+/* Para quién */
+.quien{display:flex;flex-wrap:wrap;gap:10px}
+.quien span{padding:12px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-weight:700}
+
+/* FAQ */
+.faq{max-width:860px}
+details{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:0 20px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;font-size:16.5px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--blue);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--slate)}
+
+/* Cierre */
+.cierre{background:linear-gradient(135deg,var(--n950),var(--navy));color:#fff;text-align:center;border-radius:28px;padding:56px 24px;position:relative;overflow:hidden}
+.cierre h2{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.03em;margin:0 0 10px;line-height:1.1}
+.cierre p{color:#C9D5EE;margin:0 auto 24px;max-width:620px}
+.cierre .btn{width:auto;padding:16px 30px}
+
+footer{padding:40px 0 110px;color:var(--mute);font-size:13px}
+.pie{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.pie .logos img.tfg{height:54px}
+.pie .logos img.cpq{height:30px}
+.pie p{margin:6px 0}
+.legal{margin-top:18px;font-size:11.5px;line-height:1.6}
+
+/* Botones flotantes */
+.wa-flot{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.45)}
+.wa-flot svg{width:30px;height:30px;fill:#fff}
+.barra-movil{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 88px 10px 14px;background:rgba(6,20,51,.94);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}
+.barra-movil.on{transform:none}
+.barra-movil .btn{font-size:16px;padding:13px 16px}
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"txt" "card" "extra";row-gap:26px;padding-bottom:56px}
+  .ilus{display:none}
+  .diag,.sol-g{grid-template-columns:1fr}
+  .resultado{position:static}
+  .agenda{grid-template-columns:repeat(2,1fr)}
+  .tel{display:none}
+}
+@media (max-width:640px){
+  .top .dist{display:none}
+  .logos img.tfg{height:38px} .logos img.cpq{height:20px}
+  .datos .g{grid-template-columns:1fr}
+  .dato{border-right:0;border-bottom:1px solid var(--line);padding:22px 4px}
+  .agenda,.feats{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .card{padding:26px 18px 20px}
+  .preg{flex-direction:column;align-items:flex-start}
+  .cuenta .u{min-width:0;flex:1}
+  .cuenta .lbl{display:none}
+  .chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+  .chips li{padding:9px 11px;font-size:14px}
+  .lead{margin-bottom:18px}
+}
+@media (min-width:981px){ .barra-movil{display:none} }
+@media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important;scroll-behavior:auto!important} }
+
+/* ---------- TEMPO CONTROL (sobre los estilos base) ---------- */
+.hero{background:
+    radial-gradient(900px 500px at 8% -10%,rgba(0,94,184,.6),transparent 60%),
+    radial-gradient(700px 520px at 105% 85%,rgba(242,177,1,.2),transparent 60%),
+    linear-gradient(180deg,var(--n950),var(--n900))}
+.card::before{background:linear-gradient(90deg,var(--gold),var(--blue-l),var(--navy))}
+.logos img.nub{height:46px;width:auto}
+.pie .logos img.nub{height:60px}
+.top .dist b{display:block;font-size:15px;letter-spacing:0;opacity:1}
+.sol{background:linear-gradient(180deg,#061433,#0A2A63 60%,#061433)}
+.sol::before{background:radial-gradient(circle,rgba(47,134,224,.45),transparent 65%)}
+.sol .eyebrow{color:var(--gold)}
+.sol .intro,.feat p{color:#C9D6EE}
+.feat .ic{background:linear-gradient(135deg,var(--blue-l),var(--navy))}
+.tempo-nombre{font-weight:800;background:linear-gradient(90deg,var(--gold),#FFE9A6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.incluido small{color:#B4C4E4}
+.incluido a{color:#fff;font-weight:800}
+.paso .h{min-width:38px;text-align:center}
+.rel{width:270px;margin-inline:auto;border-radius:28px;padding:16px 16px 22px;background:#0C111C;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 0 0 2px #26324A}
+.rel-p{border-radius:16px;background:#F4F7FB;color:var(--ink);padding:16px 14px;text-align:center}
+.rel-p small{display:block;font-size:11.5px;color:var(--slate);font-weight:600}
+.rel-h{font-size:46px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--navy);font-variant-numeric:tabular-nums}
+.rel-ok{margin-top:10px;padding:9px 8px;border-radius:10px;background:#E7F7EF;color:#0F7B4F;font-weight:700;font-size:13px}
+.rel-n{margin-top:8px;font-size:13px;font-weight:700}
+.rel-b{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding:0 8px}
+.rel-huella{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:radial-gradient(circle at 50% 40%,#1E3A6B,#0B1830);box-shadow:0 0 0 2px #2E4A7D,0 0 22px rgba(0,140,255,.55)}
+.rel-t{display:grid;grid-template-columns:repeat(3,24px);gap:7px}
+.rel-t i{height:17px;border-radius:5px;background:#1B2437;box-shadow:inset 0 0 0 1px #2B3854}
+.rel-modos{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.rel-modos span{font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.cot-linea{margin:14px 0 0;font-size:14.5px;color:#D7E0F2}
+.cot-linea a{color:#fff;font-weight:700}
+.cierre .cot-linea a{color:#fff}
+/* formulario de solicitud de cotización */
+.campo select,.campo textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:#FAFBFE;color:var(--ink)}
+.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(0,94,184,.14);background:#fff}
+.campo.err select{border-color:var(--bad);background:#FFF7F7}
+.campo textarea{min-height:84px;resize:vertical}
+.campo label small{font-weight:500;color:var(--mute)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opc{display:grid;gap:8px}
+.opc label{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:#FAFBFE;cursor:pointer;margin:0}
+.opc input{width:auto;margin:0;padding:0;accent-color:var(--blue);box-shadow:none}
+.opc label:has(input:checked){border-color:var(--blue);background:#EEF5FF}
+.pasos3{display:grid;gap:12px;margin:0;padding:0;list-style:none;max-width:560px}
+.pasos3 li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);font-size:15px;color:#D7E0F2}
+.pasos3 b{color:#fff}
+.pasos3 .n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--gold);color:var(--n950)}
+.volver{display:inline-block;margin-top:14px;font-weight:700;font-size:14px}
+@media (max-width:980px){ .rel,.rel-modos{display:none} }
+@media (max-width:640px){ .logos img.nub{height:34px} .dos{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<header class="hero" style="min-height:100vh">
+  <div class="wrap">
+    <div class="top">
+      <div class="logos">
+        <img class="tfg" src="../img/logo-tfg-blanco.png" alt="TFG Sistemas · TFGRUPO" width="720" height="298">
+        <span class="x" aria-hidden="true">×</span>
+        <img class="nub" src="../img/cot-nubytec-blanco.png" alt="NUBYTEC" width="200" height="160">
+      </div>
+      <div class="dist">Tempo Control<b>Solicitud de cotización</b></div>
+    </div>
+
+    <div class="hero-grid" style="grid-template-rows:auto 1fr">
+      <div class="hero-txt">
+        <span class="badge">Sin costo ni compromiso</span>
+        <h1 style="font-size:clamp(34px,4.6vw,56px)">Solicita tu cotización de <span class="hl">Tempo Control</span></h1>
+        <p class="lead">Cada empresa es distinta: el número de empleados, los centros de trabajo, los turnos y si llevas reloj checador cambian la propuesta. <b>Cuéntanos lo básico y nosotros te contactamos</b> con una cotización a tu medida.</p>
+      </div>
+      <div class="hero-extra">
+        <ol class="pasos3">
+          <li><span class="n">1</span><span><b>Llenas el formulario.</b> Te toma un minuto.</span></li>
+          <li><span class="n">2</span><span><b>Te contactamos</b> por WhatsApp o por correo para afinar los detalles.</span></li>
+          <li><span class="n">3</span><span><b>Recibes tu cotización</b> con la implementación remota incluida.</span></li>
+        </ol>
+        <a class="volver" href="./" style="color:#AFC0E0">← Ver la página del webinar</a>
+      </div>
+
+      <div class="card" id="solicitud">
+        <form id="form" novalidate>
+          <h2>Tus datos</h2>
+          <p class="sub">Con esto preparamos tu propuesta.</p>
+          <div class="campo" data-campo="nombre">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" autocomplete="name" maxlength="100" placeholder="Ej. Ana López Ruiz" required>
+            <div class="msg">Escribe tu nombre completo.</div>
+          </div>
+          <div class="campo" data-campo="empresa">
+            <label for="empresa">Empresa</label>
+            <input id="empresa" name="empresa" autocomplete="organization" maxlength="120" placeholder="Nombre de tu empresa" required>
+            <div class="msg">Escribe el nombre de tu empresa.</div>
+          </div>
+          <div class="dos">
+            <div class="campo" data-campo="telefono">
+              <label for="telefono">Teléfono (WhatsApp)</label>
+              <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="10 dígitos" required>
+              <div class="msg">Escribe un teléfono de 10 dígitos.</div>
+            </div>
+            <div class="campo" data-campo="correo">
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" inputmode="email" autocomplete="email" maxlength="150" placeholder="tu@empresa.com" required>
+              <div class="msg">Revisa tu correo.</div>
+            </div>
+          </div>
+          <div class="dos">
+            <div class="campo" data-campo="empleados">
+              <label for="empleados">¿Cuántos empleados checan?</label>
+              <select id="empleados" name="empleados" required>
+                <option value="">Elige una opción</option>
+                <option value="1-10">1 a 10</option>
+                <option value="11-25">11 a 25</option>
+                <option value="26-50">26 a 50</option>
+                <option value="51-100">51 a 100</option>
+                <option value="101-300">101 a 300</option>
+                <option value="300+">Más de 300</option>
+              </select>
+              <div class="msg">Elige cuántos empleados checan.</div>
+            </div>
+            <div class="campo" data-campo="centros">
+              <label for="centros">Centros de trabajo <small>(sucursales)</small></label>
+              <input id="centros" name="centros" type="number" inputmode="numeric" min="1" max="99" value="1">
+              <div class="msg">Escribe un número del 1 al 99.</div>
+            </div>
+          </div>
+          <div class="campo" data-campo="reloj">
+            <label>¿Quieres reloj checador?</label>
+            <div class="opc">
+              <label><input type="radio" name="reloj" value="si"> Sí, con reloj (huella, rostro o tarjeta)</label>
+              <label><input type="radio" name="reloj" value="no"> No, checarían con la app o el checador web</label>
+              <label><input type="radio" name="reloj" value="nose" checked> Todavía no sé, oriéntenme</label>
+            </div>
+          </div>
+          <div class="campo" data-campo="comentarios">
+            <label for="comentarios">Comentarios <small>(opcional)</small></label>
+            <textarea id="comentarios" name="comentarios" maxlength="500" placeholder="Turnos, horarios, si usas CONTPAQi Nóminas, cuándo quieres arrancar…"></textarea>
+          </div>
+          <div class="trampa" aria-hidden="true">
+            <label for="sitio_web">No llenar</label>
+            <input id="sitio_web" name="sitio_web" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn" id="btnEnviar" type="submit"><span class="spin" aria-hidden="true"></span><span id="btnTexto">Solicitar mi cotización →</span></button>
+          <div class="alerta" id="alerta" role="alert"></div>
+          <p class="privado">🔒 Usamos tus datos solo para preparar tu cotización y contactarte. <a href="https://tfgrupo.com.mx/aviso-de-privacidad/" target="_blank" rel="noopener">Aviso de privacidad</a></p>
+        </form>
+
+        <div class="exito" id="exito" aria-live="polite">
+          <div class="palomita" aria-hidden="true">✓</div>
+          <h3 id="exitoTitulo">¡Recibimos tu solicitud!</h3>
+          <p id="exitoTexto"></p>
+          <a class="btn wa" id="btnWa" target="_blank" rel="noopener">Escribirnos por WhatsApp ahora</a>
+          <a class="volver" href="./">← Volver a la página del webinar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<footer>
+  <div class="wrap">
+    <div class="pie">
+      <div class="logos">
+        <img class="tfg" src="../img/logo-tfg.png" alt="TFG Sistemas · TFGRUPO" width="720" height="404">
+        <img class="nub" src="../img/logo-nubytec-fondo.png" alt="NUBYTEC" width="448" height="368">
+      </div>
+      <div>
+        <p><b>TFGRUPO</b> y <b>NUBYTEC</b></p>
+        <p>WhatsApp <a href="https://wa.me/525621624167">56 2162 4167</a> · <a href="mailto:gabriel.salas@tfgrupo.com.mx">gabriel.salas@tfgrupo.com.mx</a> · <a href="https://tfgrupo.com.mx" target="_blank" rel="noopener">tfgrupo.com.mx</a></p>
+      </div>
+    </div>
+    <p class="legal">Tempo Control es un producto de Asesores en Sistemas Computacionales, S.A. de C.V.; TFGRUPO y NUBYTEC lo implementan. CONTPAQi® y CONTPAQi Nóminas® son marcas registradas de Computación en Acción, S.A. de C.V. La información legal de esta página es de carácter informativo y no sustituye asesoría jurídica. <a href="https://tfgrupo.com.mx/aviso-de-privacidad/" target="_blank" rel="noopener">Aviso de privacidad</a>.</p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   CONFIGURACIÓN
+   ENDPOINT: URL de la aplicación web de Apps Script (termina en /exec), la misma de index.html.
+   Mientras esté vacío, la página funciona en MODO DEMO (no guarda ni avisa a nadie).
+   ===================================================================== */
+const CONFIG = {
+  ENDPOINT: 'https://script.google.com/macros/s/AKfycbxYEYwvXiekolsutWKCAKtoRDvMFPHWicl_653tyre_Mb1ouzGJ4qDAxPc8Wmn3h3BoAg/exec',
+  WHATSAPP: '525621624167',
+  CONTACTO: 'Dalia Torres'
+};
+
+(function () {
+  const $ = s => document.querySelector(s);
+  if (!CONFIG.ENDPOINT) {   // copia sin conectar: que nadie la confunda con la página real
+    const av = document.createElement('div');
+    av.textContent = 'MODO DE PRUEBA: esta copia todavía no guarda registros ni manda correos.';
+    av.style.cssText = 'position:sticky;top:0;z-index:99;background:#B42318;color:#fff;font-weight:700;text-align:center;padding:8px 12px;font-size:14px';
+    document.body.prepend(av);
+  }
+  // Los datos llegan después del # (o, en ligas antiguas, después del ?). Se escriben en los campos y se quitan de la barra.
+  const h = new URLSearchParams((location.hash || '').replace(/^#/, '')), q = new URLSearchParams(location.search);
+  const dato = k => String(h.get(k) || q.get(k) || '').slice(0, 160);
+  $('#nombre').value = dato('n').slice(0, 100);
+  $('#empresa').value = dato('e').slice(0, 120);
+  $('#correo').value = dato('c').slice(0, 150);
+  $('#telefono').value = dato('t').replace(/\D/g, '').slice(0, 13);
+  const fuente = (dato('utm_source') || dato('src') || 'directo').toLowerCase().replace(/[^a-z0-9_\-]/g, '').slice(0, 40) || 'directo';
+  const idRegistro = dato('id').replace(/[^A-Za-z0-9]/g, '').slice(0, 12);
+  if (location.hash || location.search) { try { history.replaceState(null, '', location.pathname); } catch (e) { /* sin historial */ } }
+
+  const form = $('#form'), btn = $('#btnEnviar'), alerta = $('#alerta');
+  const waBase = 'https://wa.me/' + CONFIG.WHATSAPP + '?text=';
+
+  function validar(d) {
+    const err = {};
+    if (d.nombre.length < 3) err.nombre = 1;
+    if (d.empresa.length < 2) err.empresa = 1;
+    const dig = d.telefono.replace(/\D/g, '');
+    if (dig.length < 10 || dig.length > 13) err.telefono = 1;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.correo)) err.correo = 1;
+    if (!d.empleados) err.empleados = 1;
+    const c = Number(d.centros);
+    if (!(c >= 1 && c <= 99) || Math.floor(c) !== c) err.centros = 1;
+    return err;
+  }
+  function marcar(errores) {
+    document.querySelectorAll('.campo').forEach(c => c.classList.toggle('err', !!errores[c.dataset.campo]));
+    const primero = Object.keys(errores)[0];
+    if (primero && $('#' + primero)) $('#' + primero).focus();
+  }
+  form.querySelectorAll('input,select,textarea').forEach(i => i.addEventListener('input', () => i.closest('.campo') && i.closest('.campo').classList.remove('err')));
+
+  async function enviar(datos) {
+    if (!CONFIG.ENDPOINT) {                       // MODO DEMO
+      console.warn('MODO DEMO: falta CONFIG.ENDPOINT; la solicitud no se guarda.');
+      await new Promise(r => setTimeout(r, 700));
+      return { ok: true, estado: 'recibida', demo: true };
+    }
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 30000);
+    try {
+      // Sin cabecera Content-Type (va como text/plain): así no hay verificación previa CORS con Apps Script.
+      const r = await fetch(CONFIG.ENDPOINT, { method: 'POST', body: JSON.stringify(datos), signal: ctrl.signal });
+      return await r.json();
+    } finally { clearTimeout(t); }
+  }
+
+  function error(texto) {
+    alerta.innerHTML = texto + ' Si el problema sigue, <a href="' + waBase + encodeURIComponent('Hola, quiero una cotización de Tempo Control') +
+      '" target="_blank" rel="noopener">pídela por WhatsApp</a>.';
+    alerta.classList.add('on');
+  }
+  function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+  function exito(d, repetida) {
+    const nombre = d.nombre.split(/\s+/)[0];
+    const nombreCap = nombre.charAt(0).toUpperCase() + nombre.slice(1);
+    $('#exitoTitulo').textContent = repetida ? nombreCap + ', ya tenemos tu solicitud.' : '¡Recibimos tu solicitud, ' + nombreCap + '!';
+    $('#exitoTexto').innerHTML = (repetida ? 'La recibimos hace unos minutos. ' : '') + '<b>' + esc(CONFIG.CONTACTO) +
+      '</b>, de nuestro equipo, te va a contactar por WhatsApp o por correo para preparar tu cotización de Tempo Control.' +
+      (repetida ? '' : ' Te mandamos un acuse a <b>' + esc(d.correo) + '</b>.');
+    $('#btnWa').href = waBase + encodeURIComponent('Hola, acabo de solicitar una cotización de Tempo Control para ' + d.empresa);
+    form.style.display = 'none';
+    $('#exito').classList.add('on');
+    $('#solicitud').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    alerta.classList.remove('on');
+    const reloj = form.querySelector('input[name="reloj"]:checked');
+    const d = {
+      accion: 'solicitud',
+      nombre: $('#nombre').value.trim(), empresa: $('#empresa').value.trim(), telefono: $('#telefono').value.trim(),
+      correo: $('#correo').value.trim().toLowerCase(), empleados: $('#empleados').value, centros: $('#centros').value.trim() || '1',
+      reloj: reloj ? reloj.value : 'nose', comentarios: $('#comentarios').value.trim(),
+      fuente: fuente, id: idRegistro, sitio_web: $('#sitio_web').value
+    };
+    const errores = validar(d);
+    marcar(errores);
+    if (Object.keys(errores).length) return;
+
+    btn.disabled = true; btn.classList.add('cargando'); $('#btnTexto').textContent = 'Enviando tu solicitud…';
+    try {
+      const r = await enviar(d);
+      if (r && r.ok) exito(d, false);
+      else if (r && r.error === 'repetida') exito(d, true);
+      else if (r && ['nombre', 'empresa', 'telefono', 'correo', 'empleados'].indexOf(r.error) >= 0) marcar({ [r.error]: 1 });
+      else if (r && r.error === 'ocupado') error('Hay mucha demanda en este momento; intenta de nuevo en unos segundos.');
+      else error('No pudimos guardar tu solicitud.');
+    } catch (e) {
+      error('No pudimos conectar (revisa tu internet).');
+    } finally {
+      btn.disabled = false; btn.classList.remove('cargando'); $('#btnTexto').textContent = 'Solicitar mi cotización →';
+    }
+  });
+})();
+</script>
+</body>
+</html>
