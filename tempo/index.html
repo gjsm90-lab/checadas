@@ -361,7 +361,7 @@ footer{padding:40px 0 110px;color:var(--mute);font-size:13px}
       <div class="card" id="registro">
         <form id="form" novalidate>
           <h2 id="formTitulo">Regístrate aquí</h2>
-          <p class="sub" id="formSub">Es gratis. Te mandamos la liga para entrar a tu correo.</p>
+          <p class="sub" id="formSub">Es gratis. Te mandamos a tu correo la liga para entrar.</p>
           <div class="aviso-otro" id="avisoOtro"></div>
           <div class="campo" data-campo="nombre">
             <label for="nombre">Nombre completo</label>
@@ -727,9 +727,13 @@ const CONFIG = {
     } else {
       titulo = '¡Listo, ' + nombreCap + '! Tu lugar está apartado.';
       const min = Number(r.minutos != null ? r.minutos : CONFIG.MINUTOS_LIGA) || 0;
+      // Solo se prometen los recordatorios que todavía le tocan (mismas reglas que el servidor).
+      const falta = Date.parse(CONFIG.EVENTO_INICIO) - Date.now();
+      const recordamos = falta >= 30 * 3600e3 ? ' Te la recordamos un día antes, 30 y 15 minutos antes.'
+        : (falta >= 45 * 60e3 ? ' Te la recordamos 30 y 15 minutos antes.' : (falta >= 25 * 60e3 ? ' Te la recordamos 15 minutos antes.' : ''));
       texto = (min > 0 ? 'En <b>' + min + ' minutos</b> te llega a <b>' + esc(d.correo) + '</b> la liga para entrar.'
                        : 'Ya te mandamos a <b>' + esc(d.correo) + '</b> la liga para entrar.') +
-        ' Si no la ves en un par de minutos, revisa Promociones o Spam. Te la recordamos un día antes, 30 y 15 minutos antes.';
+        ' Si no la ves en un par de minutos, revisa Promociones o Spam.' + recordamos;
     }
     $('#exitoTitulo').textContent = titulo;
     $('#exitoTexto').innerHTML = texto;
